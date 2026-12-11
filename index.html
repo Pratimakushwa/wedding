@@ -47,13 +47,17 @@ svg{display:block}
 }
 .heading{font-size:clamp(48px,6vw,76px);line-height:1.1}
 .copy{font-size:14px;line-height:2;color:#7c8776}
-.actions{display:flex;justify-content:center;align-items:center;gap:10px;flex-wrap:wrap}
+.actions{
+  display:flex;justify-content:center;align-items:center;
+  gap:10px;flex-wrap:wrap;
+}
 .button{
   display:inline-flex;justify-content:center;align-items:center;gap:9px;
   min-height:43px;padding:12px 22px;
   border:1px solid var(--navy);border-radius:30px;
   background:var(--navy);color:var(--cream);
-  text-decoration:none;font-size:9px;letter-spacing:1.5px;text-transform:uppercase;
+  text-decoration:none;font-size:9px;
+  letter-spacing:1.5px;text-transform:uppercase;
   transition:transform .25s,box-shadow .25s;
 }
 .button:hover{
@@ -61,7 +65,9 @@ svg{display:block}
   box-shadow:0 9px 22px #234b5026;
 }
 .button.outline{background:transparent;color:var(--navy)}
-.button.gold{background:#e6ce93;border-color:#e6ce93;color:var(--navy)}
+.button.gold{
+  background:#e6ce93;border-color:#e6ce93;color:var(--navy);
+}
 .paper{
   background-color:var(--cream);
   background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='150' height='150'%3E%3Cfilter id='g'%3E%3CfeTurbulence baseFrequency='.7' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath d='M0 0h150v150H0z' filter='url(%23g)' opacity='.07'/%3E%3C/svg%3E");
@@ -91,16 +97,28 @@ svg{display:block}
 .header{
   position:fixed;left:50%;top:16px;transform:translateX(-50%);
   z-index:60;width:min(1310px,calc(100% - 40px));
-  padding:8px 20px;display:flex;justify-content:space-between;align-items:center;
+  padding:8px 20px;
+  display:flex;justify-content:space-between;align-items:center;
   background:#fffbeddf;border:1px solid #ffffffaa;border-radius:40px;
   backdrop-filter:blur(16px);box-shadow:0 5px 25px #234b500c;
 }
 .logo{font-size:31px;text-decoration:none}
 .nav{display:flex;gap:4px}
-.nav a{font-size:10px;text-decoration:none;padding:11px 14px;border-radius:25px}
-.nav a:hover,.nav a.active{background:var(--navy);color:var(--cream)}
-.menu-button{display:none;border:0;background:transparent;font-size:23px;color:var(--navy)}
-.progress{position:fixed;top:0;left:0;width:0;height:3px;background:var(--gold);z-index:70}
+.nav a{
+  font-size:10px;text-decoration:none;
+  padding:11px 14px;border-radius:25px;
+}
+.nav a:hover,.nav a.active{
+  background:var(--navy);color:var(--cream);
+}
+.menu-button{
+  display:none;border:0;background:transparent;
+  font-size:23px;color:var(--navy);
+}
+.progress{
+  position:fixed;top:0;left:0;width:0;height:3px;
+  background:var(--gold);z-index:70;
+}
 
 /* BACKGROUND */
 .sky{
@@ -148,7 +166,8 @@ svg{display:block}
 }
 .star:before,.star:after{
   content:"";position:absolute;left:50%;top:50%;
-  transform:translate(-50%,-50%);background:currentColor;border-radius:100%;
+  transform:translate(-50%,-50%);
+  background:currentColor;border-radius:100%;
 }
 .star:before{width:2px;height:100%}
 .star:after{width:100%;height:2px}
@@ -169,12 +188,16 @@ svg{display:block}
 @keyframes petalFall{
   0%{opacity:0;transform:translate3d(0,0,0) rotate(0)}
   10%,80%{opacity:.28}
-  100%{opacity:0;transform:translate3d(140px,1300px,0) rotate(520deg)}
+  100%{
+    opacity:0;
+    transform:translate3d(140px,1300px,0) rotate(520deg);
+  }
 }
 .rocket{
   position:absolute;left:var(--left);top:var(--top);
   width:25px;opacity:0;
-  animation:rocketTravel 27s linear infinite;animation-delay:var(--delay);
+  animation:rocketTravel 27s linear infinite;
+  animation-delay:var(--delay);
 }
 .rocket svg{width:100%;height:auto}
 @keyframes rocketTravel{
@@ -213,7 +236,8 @@ svg{display:block}
   stroke-dasharray:2 8;opacity:.2;
 }
 .heart-line{
-  fill:none;stroke:#fffef0;stroke-width:3.7;stroke-linecap:round;
+  fill:none;stroke:#fffef0;stroke-width:3.7;
+  stroke-linecap:round;
   filter:drop-shadow(0 1px 2px #526f6526);
 }
 .heart-initials{
@@ -232,8 +256,7 @@ svg{display:block}
 }
 .pass-upper{
   position:relative;z-index:3;
-  border:1px solid #cfbc92;
-  border-bottom:0;
+  border:1px solid #cfbc92;border-bottom:0;
   border-radius:17px 17px 0 0;
   overflow:hidden;text-align:left;
 }
@@ -245,14 +268,9 @@ svg{display:block}
 .pass-route svg{width:42px;height:22px;color:var(--navy)}
 .pass-names{font-size:47px;margin:24px 0;text-align:center}
 .pass-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
-
-/* The footer tucks upward behind the main card. */
 .footer-pocket{
-  position:relative;
-  z-index:2;
-  height:93px;
-  overflow:hidden;
-  border-radius:0 0 17px 17px;
+  position:relative;z-index:2;height:93px;
+  overflow:hidden;border-radius:0 0 17px 17px;
   perspective:900px;
 }
 .pass-footer{
@@ -277,11 +295,12 @@ svg{display:block}
 }
 @keyframes scrollHint{50%{transform:translateY(7px)}}
 
-/* FLORAL HOME */
+/* HERO */
 .hero-scene{
   width:min(1190px,calc(100% - 80px));margin:auto;
   min-height:100svh;padding:115px 0 65px;
-  display:grid;grid-template-columns:1fr 1fr;gap:50px;align-items:center;
+  display:grid;grid-template-columns:1fr 1fr;
+  gap:50px;align-items:center;
 }
 .js .hero-scene{
   position:absolute;left:50%;top:0;
@@ -290,11 +309,14 @@ svg{display:block}
   will-change:opacity,transform;
 }
 .hero-art{
+  display:block;height:auto;aspect-ratio:500/480;object-fit:contain;
   width:min(100%,520px);margin:auto;
   filter:drop-shadow(0 22px 15px #60775314);
   animation:artFloat 7s ease-in-out infinite;
 }
-@keyframes artFloat{50%{transform:translateY(-10px) rotate(.6deg)}}
+@keyframes artFloat{
+  50%{transform:translateY(-10px) rotate(.6deg)}
+}
 .hero-copy{text-align:center}
 .names{
   font-size:clamp(75px,8vw,117px);
@@ -350,7 +372,9 @@ svg{display:block}
   border:1px dashed #b59c6866;border-radius:50%;
 }
 .families{font-size:25px;margin:28px 0}
-.families span{display:block;font-size:17px;color:#ae955c;margin:12px}
+.families span{
+  display:block;font-size:17px;color:#ae955c;margin:12px;
+}
 .floral-divider{
   display:flex;align-items:center;justify-content:center;gap:12px;
   color:#b89c64;font-size:20px;margin:25px auto;
@@ -387,7 +411,10 @@ svg{display:block}
 }
 .flight-board .eyebrow{color:#dcc58e}
 .flight-board h3{font-size:43px;margin:15px 0}
-.pending{font-size:25px;line-height:1.6;color:#e4d3a9;margin:26px 0}
+.pending{
+  font-size:25px;line-height:1.6;
+  color:#e4d3a9;margin:26px 0;
+}
 .countdown{display:flex;justify-content:center;gap:12px;margin:28px 0}
 .digit{
   min-width:60px;padding:12px 7px;
@@ -427,7 +454,9 @@ svg{display:block}
 .event-card{grid-column:1;position:relative;min-width:0}
 .event-caption{grid-column:3;padding:35px}
 .event-row:nth-child(even) .event-card{grid-column:3;grid-row:1}
-.event-row:nth-child(even) .event-caption{grid-column:1;grid-row:1;text-align:right}
+.event-row:nth-child(even) .event-caption{
+  grid-column:1;grid-row:1;text-align:right;
+}
 .event-row:nth-child(even) .event-caption p{margin-left:auto}
 .event-pin{
   grid-column:2;grid-row:1;justify-self:center;z-index:1;
@@ -438,13 +467,18 @@ svg{display:block}
   font:78px "Cormorant Garamond",serif;color:#a8875359;
 }
 .event-caption h3{font-size:43px;margin:8px 0 15px}
-.event-caption p{font-size:13px;line-height:2;max-width:280px;color:#88765f}
+.event-caption p{
+  font-size:13px;line-height:2;max-width:280px;color:#88765f;
+}
 .ticket{
   border:1px solid #c7b18a77;border-radius:16px;overflow:hidden;
   box-shadow:0 16px 28px #77583d20;
 }
 .ticket-body{padding:28px}
-.ticket-title{font-size:47px;text-align:center;margin-bottom:26px;line-height:1.2}
+.ticket-title{
+  font-size:47px;text-align:center;
+  margin-bottom:26px;line-height:1.2;
+}
 .ticket-grid{display:grid;grid-template-columns:1fr 1fr;gap:20px}
 .full{grid-column:1/-1}
 .venue{font:25px "Cormorant Garamond",serif}
@@ -456,11 +490,14 @@ svg{display:block}
   display:grid;place-items:center;
   box-shadow:0 7px 15px #75533415;
 }
-.event-art svg{
+.event-art svg,.event-art img{
   width:155px;height:130px;
   animation:iconFloat 5s ease-in-out infinite;
 }
-@keyframes iconFloat{50%{transform:translateY(-5px) rotate(2deg)}}
+.event-art img{object-fit:cover;display:block}
+@keyframes iconFloat{
+  50%{transform:translateY(-5px) rotate(2deg)}
+}
 .stub{
   padding:22px 18px;border-top:1px dashed #b7a580;
   text-align:center;position:relative;
@@ -469,7 +506,8 @@ svg{display:block}
   content:"";position:absolute;top:-11px;
   width:22px;height:22px;border-radius:50%;background:#e7cbb5;
 }
-.stub:before{left:-11px}.stub:after{right:-11px}
+.stub:before{left:-11px}
+.stub:after{right:-11px}
 .stub .actions{gap:8px}
 .stub .button{font-size:8px;padding:10px 13px;min-height:37px}
 .stub .barcode{margin:21px auto 8px}
@@ -505,7 +543,9 @@ svg{display:block}
 }
 .forever>.wrap{position:relative;z-index:1}
 .forever .eyebrow{color:#dbc58c}
-.forever h2{font-size:clamp(95px,12vw,150px);margin:12px 0 20px}
+.forever h2{
+  font-size:clamp(95px,12vw,150px);margin:12px 0 20px;
+}
 .forever-copy{font-size:14px;line-height:2.1;color:#d1dfe1}
 .forever-rule{
   height:75px;width:1px;
@@ -525,7 +565,9 @@ svg{display:block}
 }
 .letter h3{font-size:37px;margin-bottom:17px}
 .letter p{font-size:12px;line-height:2}
-.calendar-note{font-size:10px;color:#b8ccd2;margin-top:15px;line-height:1.8}
+.calendar-note{
+  font-size:10px;color:#b8ccd2;margin-top:15px;line-height:1.8;
+}
 .runway{
   width:270px;height:165px;position:relative;margin:50px auto 25px;
   clip-path:polygon(45% 0,55% 0,100% 100%,0 100%);
@@ -551,7 +593,9 @@ svg{display:block}
   100%{transform:translateY(-110px) rotate(-90deg) scale(.2);opacity:0}
 }
 .footer-name{font-size:42px;margin-bottom:12px}
-.footer-note{font-size:8px;line-height:2;letter-spacing:2px;color:#b9cbd0}
+.footer-note{
+  font-size:8px;line-height:2;letter-spacing:2px;color:#b9cbd0;
+}
 .back-top{display:inline-block;font-size:11px;color:#e5cf99;margin-top:25px}
 
 /* AIRPLANE */
@@ -604,13 +648,15 @@ dialog img{
 
 /* LOWER SECTION ANIMATIONS */
 .reveal{
-  transition:
-    opacity .9s,
-    transform .9s cubic-bezier(.2,.7,.2,1);
+  transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1);
 }
 .motion .reveal:not(.visible){opacity:0;transform:translateY(42px)}
-.motion .reveal.from-left:not(.visible){transform:translate(-38px,24px) rotate(-2deg)}
-.motion .reveal.from-right:not(.visible){transform:translate(38px,24px) rotate(2deg)}
+.motion .reveal.from-left:not(.visible){
+  transform:translate(-38px,24px) rotate(-2deg);
+}
+.motion .reveal.from-right:not(.visible){
+  transform:translate(38px,24px) rotate(2deg);
+}
 
 @media(max-width:1000px){
   .wrap,.hero-scene{width:calc(100% - 55px)}
@@ -748,12 +794,104 @@ dialog img{
   }
   .pass-footer{transform:none!important;opacity:1!important}
 }
+
+/* Sirf Haldi aur Mehndi ki images */
+#event-haldi .event-art,
+#event-mehndi .event-art {
+  position: relative;
+  width: calc(100% - 12px);
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  margin: 28px auto 0;
+  padding: 0;
+  border: 7px solid #fffdf4;
+  border-radius: 8px;
+  overflow: hidden;
+}
+
+#event-haldi .event-art img,
+#event-mehndi .event-art img {
+  position: absolute;
+  inset: -12px;
+  width: calc(100% + 24px);
+  height: calc(100% + 24px);
+  max-width: none;
+  display: block;
+  object-fit: cover;
+  object-position: center;
+}
+
+/* Wedding card: full couple image */
+#event-wedding .event-art {
+  position: relative;
+  width: calc(100% - 16px);
+  max-width: 300px;
+  height: auto;
+  aspect-ratio: 2 / 3;
+  margin: 28px auto 0;
+  padding: 14px;
+  border: 7px solid #fffdf4;
+  border-radius: 10px;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+#event-wedding .event-art img {
+  position: static;
+  inset: auto;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 4px;
+}
+/* Katha aur Hanuman Aaradhna image fitting */
+#event-katha .event-art,
+#event-hanuman .event-art {
+  position: relative;
+  width: calc(100% - 16px);
+  max-width: 400px;
+  height: auto;
+  aspect-ratio: 4 / 3;
+  margin: 28px auto 0;
+  padding: 10px;
+  border: 7px solid #fffdf4;
+  border-radius: 8px;
+  background: #fff9eb;
+  overflow: hidden;
+  display: grid;
+  place-items: center;
+}
+
+#event-katha .event-art img,
+#event-hanuman .event-art img {
+  position: static;
+  inset: auto;
+  display: block;
+  width: 100%;
+  height: 100%;
+  min-width: 0;
+  min-height: 0;
+  max-width: 100%;
+  max-height: 100%;
+  margin: 0;
+  object-fit: contain;
+  object-position: center;
+  border-radius: 4px;
+}
 </style>
 </head>
 
 <body>
 
-<!-- REUSABLE ARTWORK -->
 <svg class="symbols" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
 <defs>
   <symbol id="plane" viewBox="0 0 180 65">
@@ -761,10 +899,14 @@ dialog img{
     <path d="M65 33h79" stroke="#f8efd9" stroke-width="2"/>
     <path d="m153 32 10 4-12 1" fill="#bfd8d8"/>
     <g fill="#d5e7de">
-      <circle cx="73" cy="36" r="1.3"/><circle cx="81" cy="36" r="1.3"/>
-      <circle cx="89" cy="36" r="1.3"/><circle cx="97" cy="36" r="1.3"/>
-      <circle cx="105" cy="36" r="1.3"/><circle cx="113" cy="36" r="1.3"/>
-      <circle cx="121" cy="36" r="1.3"/><circle cx="129" cy="36" r="1.3"/>
+      <circle cx="73" cy="36" r="1.3"/>
+      <circle cx="81" cy="36" r="1.3"/>
+      <circle cx="89" cy="36" r="1.3"/>
+      <circle cx="97" cy="36" r="1.3"/>
+      <circle cx="105" cy="36" r="1.3"/>
+      <circle cx="113" cy="36" r="1.3"/>
+      <circle cx="121" cy="36" r="1.3"/>
+      <circle cx="129" cy="36" r="1.3"/>
       <circle cx="137" cy="36" r="1.3"/>
     </g>
   </symbol>
@@ -778,7 +920,8 @@ dialog img{
       <ellipse rx="11" ry="20" cy="-9" transform="rotate(240)"/>
       <ellipse rx="11" ry="20" cy="-9" transform="rotate(300)"/>
     </g>
-    <circle r="7" fill="#c2a369"/><circle r="3" fill="#9c814d"/>
+    <circle r="7" fill="#c2a369"/>
+    <circle r="3" fill="#9c814d"/>
   </symbol>
 
   <symbol id="branch" viewBox="0 0 70 160">
@@ -867,7 +1010,8 @@ dialog img{
 <header class="header">
   <a class="logo script" href="#home" aria-label="Mukesh and Samiksha home">M & S</a>
   <button class="menu-button" id="menuButton"
-    aria-label="Toggle menu" aria-expanded="false" aria-controls="navigation">☰</button>
+    aria-label="Toggle menu" aria-expanded="false"
+    aria-controls="navigation">☰</button>
 
   <nav class="nav" id="navigation" aria-label="Main navigation">
     <a href="#home" class="active">Home</a>
@@ -892,7 +1036,6 @@ dialog img{
   <section class="opening" id="home">
     <div class="opening-sticky" id="openingSticky">
 
-      <!-- BOARDING PASS -->
       <div class="pass-scene" id="passScene">
         <div class="pass-layout">
           <div class="heart-holder" id="heartHolder">
@@ -907,7 +1050,8 @@ dialog img{
               </defs>
               <use href="#heartPath" class="heart-guide"/>
               <use href="#heartPath" class="heart-line" id="heartInk"/>
-              <text x="150" y="121" text-anchor="middle" class="heart-initials">M & S</text>
+              <text x="150" y="121" text-anchor="middle"
+                class="heart-initials">M & S</text>
               <g class="heart-plane" id="heartPlane">
                 <use href="#plane" x="-22" y="-8" width="44" height="16"/>
               </g>
@@ -929,10 +1073,14 @@ dialog img{
               <div class="pass-body">
                 <div class="pass-route">
                   <span>TWO HEARTS</span>
-                  <svg viewBox="0 0 180 65" aria-hidden="true"><use href="#plane"/></svg>
+                  <svg viewBox="0 0 180 65" aria-hidden="true">
+                    <use href="#plane"/>
+                  </svg>
                   <span>FOREVER</span>
                 </div>
+
                 <p class="pass-names script">Mukesh & Samiksha</p>
+
                 <div class="pass-grid">
                   <div>
                     <p class="label">Passenger</p>
@@ -954,7 +1102,6 @@ dialog img{
               </div>
             </article>
 
-            <!-- This piece slides behind the card -->
             <div class="footer-pocket">
               <div class="pass-footer paper" id="passFooter">
                 <div class="barcode" aria-hidden="true"></div>
@@ -969,100 +1116,38 @@ dialog img{
         </div>
       </div>
 
-      <!-- FLORAL HERO -->
       <div class="hero-scene" id="heroScene">
         <div class="hero-art-wrap">
-          <svg class="hero-art" viewBox="0 0 500 480"
-            role="img" aria-label="Floral arch with an illustrated bride and groom">
-            <defs>
-              <linearGradient id="archSky" x2="0" y2="1">
-                <stop stop-color="#c9ded6"/>
-                <stop offset="1" stop-color="#eee7cf"/>
-              </linearGradient>
-              <linearGradient id="dress" x2="1" y2="1">
-                <stop stop-color="#d9a791"/>
-                <stop offset="1" stop-color="#a86c60"/>
-              </linearGradient>
-            </defs>
-
-            <ellipse cx="250" cy="432" rx="177" ry="20" fill="#59765915"/>
-            <path d="M120 420V170a130 130 0 0 1 260 0v250"
-              fill="url(#archSky)" stroke="#bea374" stroke-width="5"/>
-            <path d="M131 416V172a119 119 0 0 1 238 0v244"
-              fill="none" stroke="#dfcba0" stroke-width="2"/>
-            <path d="M250 40v45" stroke="#aa8e59" stroke-width="2"/>
-            <path d="M242 86h16l5 17h-26Z" fill="#bca171"/>
-            <text x="250" y="209" text-anchor="middle"
-              font-family="Great Vibes,cursive" font-size="62" fill="#667b5f">M & S</text>
-
-            <g opacity=".9">
-              <use href="#branch" x="60" y="242" width="83" height="177" transform="rotate(-20 100 330)"/>
-              <use href="#branch" x="359" y="244" width="78" height="177" transform="rotate(20 398 330)"/>
-              <use href="#branch" x="90" y="82" width="70" height="159" transform="rotate(23 125 162)"/>
-              <use href="#branch" x="340" y="80" width="70" height="159" transform="rotate(-23 375 162)"/>
-              <use href="#branch" x="158" y="10" width="60" height="135" transform="rotate(65 188 78)"/>
-              <use href="#branch" x="281" y="10" width="60" height="135" transform="rotate(-65 311 78)"/>
-            </g>
-
-            <g color="#d5a091">
-              <use href="#flower" x="104" y="91" width="60" height="60"/>
-              <use href="#flower" x="167" y="35" width="55" height="55"/>
-              <use href="#flower" x="322" y="70" width="62" height="62"/>
-              <use href="#flower" x="365" y="285" width="59" height="59"/>
-              <use href="#flower" x="69" y="344" width="57" height="57"/>
-            </g>
-
-            <g color="#f5ecd5">
-              <use href="#flower" x="133" y="61" width="49" height="49"/>
-              <use href="#flower" x="264" y="23" width="61" height="61"/>
-              <use href="#flower" x="366" y="147" width="45" height="45"/>
-              <use href="#flower" x="64" y="282" width="51" height="51"/>
-              <use href="#flower" x="398" y="362" width="47" height="47"/>
-            </g>
-
-            <rect x="110" y="354" width="75" height="62" rx="5" fill="#92aaa0"/>
-            <path d="M119 354v-18h54v18" fill="none" stroke="#9f8b61" stroke-width="4"/>
-            <path d="M126 354v62m43-62v62" stroke="#d9caa3" stroke-width="5"/>
-
-            <circle cx="221" cy="288" r="18" fill="#bb8d70"/>
-            <path d="M204 286q-7-28 18-26q24 2 18 28l-12-11-23 9Z" fill="#454337"/>
-            <path d="M202 312q21-17 43 0l12 63h-66Z" fill="#f5e7c6"/>
-            <path d="m200 365-7 58h64l-14-59Z" fill="#e8d9b5"/>
-            <path d="m210 307 18 69 11-3-12-67Z" fill="#a77564"/>
-            <path d="m199 324-26 24 29 18" fill="none" stroke="#edddbd" stroke-width="12" stroke-linecap="round"/>
-
-            <circle cx="283" cy="288" r="17" fill="#c89b7e"/>
-            <path d="M267 287q-7-29 18-27q23 1 18 30l-13-13-21 10Z" fill="#494035"/>
-            <path d="M273 306q-19 7-16 32h47l-5-28Z" fill="#b67c69"/>
-            <path d="M266 332q-17 46-42 91q56 25 113-1l-43-91Z" fill="url(#dress)"/>
-            <path d="M293 268q20 13 18 53l25 79-30-12-20-91Z" fill="#d9a58c" opacity=".92"/>
-            <path d="m258 324-19 22-17-12" fill="none" stroke="#c89b7e" stroke-width="9" stroke-linecap="round"/>
-            <path d="M231 415q48 21 99-1M243 397q36 15 73 0" fill="none" stroke="#e4c38e" stroke-width="3"/>
-
-            <g fill="#edcc93">
-              <circle cx="272" cy="357" r="3"/>
-              <circle cx="291" cy="370" r="3"/>
-              <circle cx="262" cy="380" r="3"/>
-              <circle cx="282" cy="395" r="3"/>
-              <circle cx="307" cy="406" r="3"/>
-            </g>
-          </svg>
+          <img
+            class="hero-art"
+            id="heroImage"
+            src="img2.webp"
+            alt="Mukesh and Samiksha"
+            width="500"
+            height="480"
+            decoding="async">
         </div>
 
         <div class="hero-copy">
           <p class="eyebrow">Together with our families</p>
           <h1 class="names script">
-            <span>Mukesh</span><span class="amp">&</span><span>Samiksha</span>
+            <span>Mukesh</span>
+            <span class="amp">&</span>
+            <span>Samiksha</span>
           </h1>
-          <p class="hero-quote serif">Do parivaaron ki khushi,<br>ek naye safar ki shuruaat.</p>
-          <p class="hero-place eyebrow">Hariwatika · Bettiah · West Champaran</p>
+          <p class="hero-quote serif">
+            Do parivaaron ki khushi,<br>
+            ek naye safar ki shuruaat.
+          </p>
+          <p class="hero-place eyebrow">
+            Hariwatika · Bettiah · West Champaran
+          </p>
           <div class="actions">
             <a class="button" href="#invitation">Our invitation</a>
             <a class="button outline" href="#functions">Celebrations</a>
           </div>
         </div>
       </div>
-
     </div>
   </section>
 
@@ -1071,7 +1156,9 @@ dialog img{
   <section class="invitation-section wrap" id="invitation">
     <div class="reveal">
       <article class="invite paper tilt">
-        <div class="stamp" aria-hidden="true">M & S<br>FOREVER<br>JOURNEY</div>
+        <div class="stamp" aria-hidden="true">
+          M & S<br>FOREVER<br>JOURNEY
+        </div>
         <h2 class="script">You're invited<br>aboard</h2>
         <p class="copy">
           With the blessings of our families,<br>
@@ -1099,7 +1186,9 @@ dialog img{
         <div class="air-window tilt">
           <img data-photo="0" alt="Sample wedding photograph" loading="lazy">
         </div>
-        <p class="photo-note">Sample photograph · replace with your couple photo</p>
+        <p class="photo-note">
+          Sample photograph · replace with your couple photo
+        </p>
       </div>
 
       <div class="reveal from-right">
@@ -1148,7 +1237,9 @@ dialog img{
         </button>
       </div>
 
-      <p class="photo-note">Sample photo placements · tap a photo to open</p>
+      <p class="photo-note">
+        Sample photo placements · tap a photo to open
+      </p>
     </section>
   </div>
 </section>
@@ -1173,7 +1264,9 @@ dialog img{
     <div class="blessing-grid">
       <div class="blessing-copy reveal from-left">
         <p class="eyebrow">A little request</p>
-        <p class="serif">Your presence and blessings<br>are our greatest gift.</p>
+        <p class="serif">
+          Your presence and blessings<br>are our greatest gift.
+        </p>
       </div>
 
       <div class="reveal from-right">
@@ -1185,26 +1278,36 @@ dialog img{
             har din mein thodi si hasi ho,<br>
             aur har mod par ek doosre ka saath ho.
           </p>
-          <p style="margin-top:16px">A beautiful beginning. A lifetime to grow.</p>
+          <p style="margin-top:16px">
+            A beautiful beginning. A lifetime to grow.
+          </p>
         </article>
       </div>
     </div>
 
-    <button class="button gold" id="saveAll">↓ Save confirmed celebrations</button>
-    <p class="calendar-note">Only events with confirmed dates are included.</p>
+    <button class="button gold" id="saveAll">
+      ↓ Save confirmed celebrations
+    </button>
+    <p class="calendar-note">
+      Only events with confirmed dates are included.
+    </p>
 
     <div class="runway" aria-hidden="true">
       <svg viewBox="0 0 180 65"><use href="#plane"/></svg>
     </div>
 
     <p class="footer-name script">Mukesh & Samiksha</p>
-    <p class="footer-note">TWO FAMILIES. ONE BEAUTIFUL BEGINNING.<br>MADE WITH LOVE · M & S</p>
+    <p class="footer-note">
+      TWO FAMILIES. ONE BEAUTIFUL BEGINNING.<br>
+      MADE WITH LOVE · M & S
+    </p>
     <a href="#home" class="back-top">Back to the beginning ↑</a>
   </div>
 </section>
 </main>
 
-<button class="sound" id="sound" aria-label="Play gentle music" aria-pressed="false">♫</button>
+<button class="sound" id="sound"
+  aria-label="Play gentle music" aria-pressed="false">♫</button>
 
 <dialog id="photoDialog" aria-label="Wedding photo preview">
   <button class="close-photo" id="closePhoto" aria-label="Close photo">×</button>
@@ -1216,21 +1319,15 @@ dialog img{
 <script>
 "use strict";
 
-/* ====================================================
-   PERSONAL DETAILS
+/*
+  Images in the same folder as index.html:
 
-   Replace sample photos:
-   photos: ["images/couple.jpg", "images/photo2.jpg", ...]
+  img2.webp  = hero
+  haldi.jpg  = Haldi
+  mehndi.jpg = Mehndi
 
-   Wedding and Bahubhoj dates are pending because the
-   earlier invitation contained conflicting dates.
-
-   Confirmed date format:
-   "YYYY-MM-DDTHH:MM:SS+05:30"
-
-   Optional song:
-   musicUrl: "music/wedding.mp3"
-==================================================== */
+  Existing gallery images remain unchanged.
+*/
 
 const SAMPLE =
   "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&q=85";
@@ -1243,10 +1340,14 @@ const CONFIG = {
   musicUrl: ""
 };
 
+document.getElementById("heroImage").src = CONFIG.heroImage;
+
 const EVENTS = [
   {
     id:"katha",
     name:"Katha / Matkore",
+    image:"img8.png",
+
     date:"2027-03-13T21:00:00+05:30",
     time:"9:00 PM",
     venue:"Hariwatika",
@@ -1259,6 +1360,7 @@ const EVENTS = [
   },
   {
     id:"mehndi",
+    image:"img3.webp",
     name:"Mehndi",
     date:"2027-03-13T22:00:00+05:30",
     time:"10:00 PM",
@@ -1272,6 +1374,7 @@ const EVENTS = [
   },
   {
     id:"haldi",
+    image:"R.jpg",
     name:"Haldi",
     date:"2027-03-13T12:00:00+05:30",
     time:"12:00 PM",
@@ -1299,6 +1402,8 @@ const EVENTS = [
   {
     id:"wedding",
     name:"Wedding",
+        image:"img7.png",
+
     date:CONFIG.weddingDate,
     time:"5:00 PM",
     venue:"Hariwatika → Gogha",
@@ -1408,9 +1513,19 @@ $("#eventList").innerHTML = EVENTS.map((event,index)=>{
             </div>
 
             <div class="event-art" style="--color:${event.color}">
-              <svg viewBox="0 0 180 140" aria-hidden="true">
-                <use href="#${event.icon}"/>
-              </svg>
+              ${event.image ? `
+                <img
+                  src="${escapeHTML(event.image)}"
+                  alt="${escapeHTML(event.name)}"
+                  width="155"
+                  height="130"
+                  loading="lazy"
+                  decoding="async">
+              ` : `
+                <svg viewBox="0 0 180 140" aria-hidden="true">
+                  <use href="#${event.icon}"/>
+                </svg>
+              `}
             </div>
           </div>
 
@@ -1426,7 +1541,9 @@ $("#eventList").innerHTML = EVENTS.map((event,index)=>{
                 <button class="button outline" data-calendar="${event.id}">
                   + Add to calendar
                 </button>`:`
-                <p class="date-note">Calendar available once the date is confirmed.</p>`}
+                <p class="date-note">
+                  Calendar available once the date is confirmed.
+                </p>`}
             </div>
 
             <div class="barcode" aria-hidden="true"></div>
@@ -1486,7 +1603,8 @@ function createSky(){
     container.appendChild(cloud);
   });
 
-  [10,31,53,75,93].forEach((top,index)=>{
+  /* Original five planes + two extra planes */
+  [10,31,53,75,93,44,84].forEach((top,index)=>{
     const plane = document.createElement("div");
     plane.className = "small-plane";
     plane.style.cssText =
@@ -1496,7 +1614,11 @@ function createSky(){
     container.appendChild(plane);
   });
 
-  [{left:7,top:25},{left:89,top:57},{left:12,top:88}].forEach((position,index)=>{
+  [
+    {left:7,top:25},
+    {left:89,top:57},
+    {left:12,top:88}
+  ].forEach((position,index)=>{
     const rocket = document.createElement("div");
     rocket.className = "rocket";
     rocket.style.cssText =
@@ -1695,7 +1817,7 @@ tiltCards.forEach(card=>{
   card.addEventListener("pointercancel",reset);
 });
 
-/* OPENING TRANSITION */
+/* OPENING TRANSITION — SAME AS YOUR PROVIDED CODE */
 const opening = $("#home");
 const sticky = $("#openingSticky");
 const passScene = $("#passScene");
@@ -1743,7 +1865,6 @@ function updateOpening(){
 
   openingProgress=clamp((scrollY-openingTop)/openingDistance);
 
-  /* 1. Barcode footer folds and slides behind the upper card. */
   const tuck=ease((openingProgress-.035)/.30);
 
   passFooter.style.transform=
@@ -1752,11 +1873,9 @@ function updateOpening(){
   passFooter.style.opacity=String(1-ease((tuck-.78)/.22));
   passBack.style.opacity=String(1-tuck*.75);
 
-  /* 2. Heart and scroll hint soften away. */
   heartHolder.style.opacity=String(1-ease((openingProgress-.12)/.35));
   $("#passScroll").style.opacity=String(1-ease(openingProgress/.18));
 
-  /* 3. The remaining card moves slightly upward and fades. */
   const leave=ease((openingProgress-.22)/.39);
 
   passScene.style.opacity=String(1-leave);
@@ -1765,7 +1884,6 @@ function updateOpening(){
 
   passScene.inert=leave>.95;
 
-  /* 4. Floral home enters smoothly in the same viewport. */
   const enter=ease((openingProgress-.43)/.39);
 
   heroScene.style.opacity=String(enter);
